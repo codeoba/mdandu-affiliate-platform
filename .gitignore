@@ -1,0 +1,5 @@
+﻿/storage/*.sqlite*
+/storage/digital_products/*
+/public/uploads/products/*
+/public/uploads/avatars/*
+!.gitkeep
